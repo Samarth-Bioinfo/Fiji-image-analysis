@@ -18,7 +18,7 @@ Parts 3 and 4 also need the **MorphoLibJ** plugin. How to install it is explaine
 ---
 
 ### Data
-This is the location of your date you use for the analysis in cludes images, table, and files.
+Download the course data as a ZIP from the (https://github.com/FrancisCrickInstitute/introduction-to-image-analysis-fiji) (green **Code** button > **Download ZIP**). Part 1 uses `Data/Quizzes/` and `Data/demos/`; Parts 2 to 4 use the ten images in `Data/idr0028/`, from IDR study [idr0028](https://idr.openmicroscopy.org/study/idr0028/) (Pascual-Vargas et al., 2017; CC BY 4.0).
 
 ---
 
@@ -60,7 +60,7 @@ Microscope images are more than pixels. The file also carries **metadata**: pixe
 ![Image properties](images/intro_03_properties.png)
 *Image > Properties shows the pixel size Fiji will use for every measurement: 0.454 µm per pixel for this image.*
 
-**What to notice:** the pixel size came from the file itself, so any area or length you measure on this image is in µm. If you open the same image as a plain TIFF exported without metadata, the pixel size is lost and Fiji falls back to pixels. You'll see this happen in [1.5](#15-multichannel-images).
+**What to notice:** the pixel size came from the file itself, so any area or length you measure on this image is in µm.
 
 ### 1.3 Bit depth and saturation
 
@@ -91,7 +91,7 @@ Adjusting brightness and contrast only changes how the image is **displayed**. T
 4. Hover over the same nucleus again. The value hasn't changed.
 5. Close the window **without** clicking **Apply**.
 
-**Note**: Pressing Apply would write the adjusted display into the pixel values themselves, and any intensity measured afterwards would no longer reflect the original data. Adjust the display as much as you need to see your cells, but never press Apply on an image you plan to measure. **"So never change original pixel valuse through this option this is only for visual checking"**
+**Note**: Pressing Apply would write the adjusted display into the pixel values themselves, and any intensity measured afterwards would no longer reflect the original data. Adjust the display as much as you need to see your cells, but never press Apply on an image you plan to measure. **"So never change original pixel values through this option this is only for visual checking"**
 
 ### 1.5 Multichannel images
 
