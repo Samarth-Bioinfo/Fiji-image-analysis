@@ -1,7 +1,7 @@
 # Image Analysis with Fiji: from basics to batch processing
 
 
-It starts with the basics (opening images, metadata, filtering, thresholding, measuring) and then works through three analyses on the same set of cell images: counting nuclei, measuring nuclear YAP/TAZ intensity, and calculating a nuclear-to-cytoplasmic ratio for each cell. Every analysis is done by hand first and then automated with a Fiji macro.
+The process starts with the basics (opening images, metadata, filtering, thresholding, measuring) and then works through three analyses on the same set of cell images: counting nuclei, measuring nuclear YAP/TAZ intensity, and calculating a nuclear-to-cytoplasmic ratio for each cell. Every analysis is done by hand first and then automated with a Fiji macro.
 
 
 ---
